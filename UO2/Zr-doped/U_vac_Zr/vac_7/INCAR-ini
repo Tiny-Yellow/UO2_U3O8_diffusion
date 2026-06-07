@@ -10,7 +10,7 @@ GGA = PE
 Global Parameters
 ISTART =  0            (Read existing wavefunction; if there)
 ISPIN  =  2            (Non-Spin polarised DFT)
-MAGMOM =  8*2 7*-2 -1.1 4*2 1.1 3*2 3*-2 -1.1 -2 -1.1 0 64*0
+MAGMOM =  8*2 8*-2 8*2 6*-2 0 64*0
 # ICHARG =  1         (Non-self-consistent: GGA/LDA band structures)
 LREAL  =  AUTO       (Projection operators: automatic)
 ENCUT  =  500        (Cut-off energy for plane wave basis set, in eV)
